@@ -1,5 +1,5 @@
 outs:
-- md5: e131242ebe69ba876771755faf75a98b
-  size: 31515
+- md5: 9dd84e6e80d43fc45118c38926a2de89
+  size: 33086
   hash: md5
   path: retail_sales.csv
