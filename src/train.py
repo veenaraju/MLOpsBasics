@@ -13,7 +13,7 @@ from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 from src.preprocessing import load_data, preprocess_data
 
 # --------------------------------------------------
-# 1. Load configuration
+# 1. Load configuration - updated
 # --------------------------------------------------
 
 with open("config/config.yaml", "r") as file:
